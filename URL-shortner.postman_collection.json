@@ -1,0 +1,228 @@
+{
+	"info": {
+		"_postman_id": "fb0dae7e-9f2d-4984-9806-31a738a3d69d",
+		"name": "URL-shortner",
+		"description": "Url Shortner",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19273483",
+		"_collection_link": "https://speeding-escape-553303.postman.co/workspace/987b39ca-cddf-463a-87d0-6549ded31ea1/collection/19273483-fb0dae7e-9f2d-4984-9806-31a738a3d69d?action=share&source=collection_link&creator=19273483"
+	},
+	"item": [
+		{
+			"name": "signup",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"firstName\":\"Piyush\",\r\n    \"lastName\":\"Garg\",\r\n    \"email\":\"piyush.dev@gmail.com\",\r\n    \"password\":\"12\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/user/signup",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"user",
+						"signup"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\":\"\",\r\n    \"password\":\"\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/user/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"user",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "url-shorter",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEzNjA5YTJiLTA4NzQtNDg3NS04Njc5LTUwZmQ2YjA1NDlmNiIsImlhdCI6MTc2NzU5NTAwNX0.1naZFo3d_bewXwfBjb5m054Pe4A6DvOnYKG_WnMjaTc",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"url\":\"https://piyushgarg2.dev\",\r\n    \"code\":\"aliimam12334abc\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/shorten",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"shorten"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "redirect-shortURL",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEzNjA5YTJiLTA4NzQtNDg3NS04Njc5LTUwZmQ2YjA1NDlmNiIsImlhdCI6MTc2NzU5NTAwNX0.1naZFo3d_bewXwfBjb5m054Pe4A6DvOnYKG_WnMjaTc",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"url\":\"https://piyushgarg2.dev\",\r\n    \"code\":\"aliimam12334abc\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/shorten",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"shorten"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get-codes",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEzNjA5YTJiLTA4NzQtNDg3NS04Njc5LTUwZmQ2YjA1NDlmNiIsImlhdCI6MTc2NzU5NTAwNX0.1naZFo3d_bewXwfBjb5m054Pe4A6DvOnYKG_WnMjaTc",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"url\":\"https://piyushgarg2.dev\",\r\n    \"code\":\"aliimam12334abc\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/shorten",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"shorten"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete-url",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEzNjA5YTJiLTA4NzQtNDg3NS04Njc5LTUwZmQ2YjA1NDlmNiIsImlhdCI6MTc2NzU5NTAwNX0.1naZFo3d_bewXwfBjb5m054Pe4A6DvOnYKG_WnMjaTc",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"url\":\"https://piyushgarg2.dev\",\r\n    \"code\":\"aliimam12334abc\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/shorten",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"shorten"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
